@@ -39,7 +39,6 @@
     'rupnidhi-desktop.webp', 'rupnidhi-mobile.webp',
     'swarnalagna-desktop.webp', 'swarnalagna-mobile.webp',
     'voiceofjagadguru-desktop.png', 'voiceofjagadguru-mobile.png',
-    'v4startup-desktop.png', 'v4startup-mobile.png',
     'workack-desktop.webp', 'workack-mobile.webp'
   ];
 
@@ -125,8 +124,6 @@
           line: 'Hi, I’m Ragul, a full-stack and Shopify developer. Let me show you around. It takes about a minute.' },
         { id: 'work', target: '.selected-work',
           line: 'These are projects I’ve built: Shopify stores like The World of Nerds and Evarrah, and Opalline, a Shopify store with its own billing software.' },
-        { id: 'v4', target: 'a[href="work/v4startup.html"]',
-          line: 'For V4 Startup I built a complete CRM, with separate dashboards for admins, employees and clients.' },
         { id: 'jagadguru', target: 'a[href="work/voiceofjagadguru.html"]',
           line: 'Voice of Jagadguru is a complete website with a CMS, so the team uploads content themselves.' },
         { id: 'statement', target: '.statement',
@@ -151,7 +148,6 @@
         opalline: 'Opalline is a Shopify store plus billing software.',
         rupnidhi: 'Rupnidhi is a complete GST billing and inventory dashboard, with job-work challans and one-click GSTR exports.',
         swarnalagna: 'Swarna Lagna is a complete matrimony platform with member dashboards and AI 10-Porutham matching.',
-        v4startup: 'V4 Startup is a complete CRM with separate dashboards for admins, employees and clients.',
         voiceofjagadguru: 'Voice of Jagadguru is a complete website with a CMS the owners use to upload content themselves.'
       },
 
@@ -194,7 +190,7 @@
       },
 
       /* fixed positions per page — the key is the page slug (index.html
-         → "index", work/v4startup.html → "v4startup"); unknown pages
+         → "index", work/workack.html → "workack"); unknown pages
          use "default". Each entry: selector (which section must be in
          view), side (left|right), size (avatar width px), bottom (px
          from the viewport bottom, before avoidance), line (a key in
@@ -371,16 +367,6 @@
         altMobile: 'Voice of Jagadguru website on mobile'
       },
       {
-        slug: 'v4startup', name: 'V4 Startup',
-        site: 'v4startup.com', url: 'https://v4startup.com',
-        type: 'CRM', listType: 'CRM', platform: '',
-        employer: 'Neoera Infotech',
-        year: 'TODO', role: 'TODO', client: 'TODO',
-        desc: 'CRM with separate dashboards for admins, employees and clients',
-        altDesktop: 'V4 Startup website on desktop',
-        altMobile: 'V4 Startup website on mobile'
-      },
-      {
         slug: 'workack', name: 'Workack',
         site: 'workack.com', url: 'https://workack.com',
         type: 'Web app design & build', listType: 'Web app', platform: 'PHP · MySQL',
@@ -482,7 +468,7 @@
           duties: [
             'Delivered 15+ production full-stack web projects for clients, including backend development, database design, hosting and deployment.',
             'Engineered Rupnidhi (GST billing, inventory and manufacturing dashboard), Workack (CRM, HR and Sales dashboard), an e-commerce platform with custom CMS for Anicham Boutique, and a Blog CMS syndicating content across 3 websites.',
-            'Built secure admin backends for Voice of Jagadguru and Divasprik, an Attendance Portal, V4Startup with a PSG variant, the Swarnalagna matrimony platform with AI porutham matching, and a responsive brand website for Virmodello.'
+            'Built secure admin backends for Voice of Jagadguru and Divasprik, an Attendance Portal, the Swarnalagna matrimony platform with AI porutham matching, and a responsive brand website for Virmodello.'
           ],
           stack: 'TODO'
         }

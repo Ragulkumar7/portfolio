@@ -379,7 +379,7 @@ async function checkCancel(browser, failures) {
 }
 
 /* ---------------------------------------------------------------- 3 -- */
-/* the tour: 7 steps in order, captions equal data.js, scroll targets,
+/* the tour: every step in order, captions equal data.js, scroll targets,
    Prev / Next / Skip / keyboard, pause on manual scroll, auto-advance */
 
 async function checkTour(browser, failures) {

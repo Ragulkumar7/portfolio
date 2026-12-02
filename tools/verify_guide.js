@@ -734,7 +734,7 @@ async function main() {
   const errorPages = new Set();
   const browser = await chromium.launch();
   const targets = QUICK
-    ? PAGES.filter((p) => ['index.html', 'contact.html', 'certificates.html', 'work/v4startup.html'].includes(p))
+    ? PAGES.filter((p) => ['index.html', 'contact.html', 'certificates.html', 'work/workack.html'].includes(p))
     : PAGES;
 
   for (const vp of VIEWPORTS) {
